@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kasparro Agentic System - Output Viewer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <div class="logo">KASPARRO <span class="badge">AGENTIC</span></div>
+            <h1>Content Generation System Output</h1>
+        </header>
+
+        <main>
+            <!-- Navigation Cards -->
+            <div class="grid-container">
+                <div class="card" onclick="viewPage('product')">
+                    <div class="card-icon">🛍️</div>
+                    <h2>Product Page</h2>
+                    <p>Generated landing page content including benefits and ingredients.</p>
+                </div>
+                <div class="card" onclick="viewPage('faq')">
+                    <div class="card-icon">❓</div>
+                    <h2>FAQ Page</h2>
+                    <p>Automated FAQ generation categorized by topic.</p>
+                </div>
+                <div class="card" onclick="viewPage('comparison')">
+                    <div class="card-icon">🆚</div>
+                    <h2>Comparison Page</h2>
+                    <p>Competitive analysis vs fictional competitor.</p>
+                </div>
+            </div>
+
+            <!-- Content Display Area -->
+            <div id="content-viewer" class="viewer hidden">
+                <div class="viewer-header">
+                    <button class="back-btn" onclick="closeViewer()">← Back</button>
+                    <h2 id="viewer-title">Page Title</h2>
+                    <div class="toggle-container">
+                        <span class="badget">PREVIEW</span>
+                    </div>
+                </div>
+                <div id="viewer-body" class="viewer-content">
+                    <!-- Dynamic Content Loaded Here -->
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
